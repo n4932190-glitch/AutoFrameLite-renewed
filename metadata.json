@@ -1,0 +1,6 @@
+{
+  "name": "AutoFrame Lite",
+  "description": "Lightweight offline native-styled video editor that generates timed 9:16 videos with Ken Burns zoom and blurred backgrounds from images and a timestamp script.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
